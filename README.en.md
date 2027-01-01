@@ -22,7 +22,7 @@
 
 </div>
 
-Cloudy is a free and open-source desktop app for [NetEase Cloud Music](https://music.163.com) (网易云音乐), a music streaming service in China. It is written in Go with [MyGo](https://github.com/egoist/mygo), a native UI framework. The app draws its whole interface itself and uses no WebView, and the Windows installer is about 19 MB.
+Cloudy is a free and open-source desktop app for [NetEase Cloud Music](https://music.163.com) (网易云音乐), a music streaming service in China. It is written in Go with [MyGo](https://github.com/egoist/mygo), a native UI framework. The app draws its whole interface itself and uses no WebView, and the Windows installer is about 20 MB.
 
 nya ([@nya-owo](https://github.com/nya-owo)) maintains Cloudy. It began as a modified version of egoist's mygo-cloudmusic, which has since been archived; egoist's current project is [egoist/mygo-music](https://github.com/egoist/mygo-music).
 
